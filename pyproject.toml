@@ -6,15 +6,15 @@ authors = ["Danial Azam <dazam92@gmail.com>"]
 readme = "README.md"
 
 [tool.poetry.dependencies]
-python = "^3.10"
+python = ">=3.11.5,<3.14"
 requests = "^2.31.0"
 pandas = "^2.1.4"
 duckdb = "^0.9.2"
-fastapi = "^0.105.0"
+fastapi = ">=0.135,<1"
 Flask = "^3.0.0"
 streamlit = "^1.29.0"
 matplotlib = "^3.8.2"
-streamlit-extras = "^0.3.6"
+streamlit-extras = "^0.4.7"
 
 [tool.poetry.dev-dependencies]
 
